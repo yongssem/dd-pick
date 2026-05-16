@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(move index.html dev\\\\index.html)",
+      "PowerShell(New-Item -ItemType Directory -Force dev)",
+      "PowerShell(Move-Item index.html dev\\\\index.html)"
+    ]
+  }
+}

@@ -74,7 +74,27 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <main className="flex-1 flex items-center justify-center p-6">
+      <header className="bg-surface/80 backdrop-blur-md border-b-2 border-secondary shadow-[0_4px_0_0_#4f5e81] sticky top-0 z-50">
+        <div className="flex justify-between items-center w-full px-6 py-3 max-w-canvas mx-auto">
+          <button
+            onClick={reset}
+            className="flex items-center gap-2 transition-transform hover:-translate-y-0.5 active:translate-y-1"
+            aria-label="홈으로"
+          >
+            <span className="material-symbols-outlined fill text-primary-container text-3xl">casino</span>
+            <span className="font-display font-extrabold text-xl md:text-2xl text-primary">뚝딱 번호뽑기</span>
+          </button>
+          <div className="flex items-center gap-1">
+            {mode === 'picking' && (
+              <button onClick={reset} className="icon-btn" aria-label="설정">
+                <span className="material-symbols-outlined">settings</span>
+              </button>
+            )}
+          </div>
+        </div>
+      </header>
+
+      <main className="flex-1 flex items-center justify-center px-6 py-10 w-full max-w-canvas mx-auto">
         {mode === 'setup' ? (
           <SetupScreen onStart={start} />
         ) : (
