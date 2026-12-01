@@ -109,7 +109,7 @@ export default function App() {
           />
         )}
       </main>
-      <Footer />
+      <Footer showUpdates={mode === 'setup'} />
     </div>
   )
 }
